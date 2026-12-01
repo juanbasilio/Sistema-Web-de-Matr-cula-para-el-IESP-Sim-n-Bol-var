@@ -7,7 +7,12 @@ require_once __DIR__ .
 require_once __DIR__ .
     '/../../config/conexion.php';
 
-verificarRol(['Estudiante']);
+verificarRol([
+    'Estudiante',
+    'Administrador',
+    'Personal de matricula'
+]);
+
 
 header('Content-Type: application/json; charset=utf-8');
 

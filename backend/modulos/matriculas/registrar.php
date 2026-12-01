@@ -9,7 +9,11 @@ require_once __DIR__ .
 
 header('Content-Type: application/json; charset=utf-8');
 
-verificarRol(['Estudiante']);
+verificarRol([
+    'Estudiante',
+    'Administrador',
+    'Personal de matricula'
+]);
 
 function responder($success, $mensaje, $codigo = 200)
 {
@@ -30,6 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 verificarToken();
 
 $idUsuario = $_SESSION['id_usuario'];
+$rol = $_SESSION['rol'];
 
 $idPeriodo = filter_var(
     $_POST['id_periodo'] ?? null,
@@ -69,21 +74,56 @@ try {
 
     // Obtener el estudiante desde su sesion.
 
+   
+// Identificar al estudiante de la matricula.
+
+if ($rol === 'Estudiante') {
+
     $consulta = $pdo->prepare(
-        "SELECT id_estudiante
-         FROM estudiantes
-         WHERE id_usuario = ?"
+        "SELECT e.id_estudiante
+         FROM estudiantes e
+         INNER JOIN usuarios u
+         ON e.id_usuario = u.id_usuario
+         WHERE e.id_usuario = ?
+         AND u.estado = 1"
     );
 
     $consulta->execute([$idUsuario]);
 
-    $idEstudiante = $consulta->fetchColumn();
+} else {
 
-    if (!$idEstudiante) {
+    $idSeleccionado = filter_var(
+        $_POST['id_estudiante'] ?? null,
+        FILTER_VALIDATE_INT,
+        ['options' => ['min_range' => 1]]
+    );
+
+    if (!$idSeleccionado) {
         throw new DomainException(
-            'No existe un registro de estudiante.'
+            'Selecciona un estudiante valido.'
         );
     }
+
+    $consulta = $pdo->prepare(
+        "SELECT e.id_estudiante
+         FROM estudiantes e
+         INNER JOIN usuarios u
+         ON e.id_usuario = u.id_usuario
+         WHERE e.id_estudiante = ?
+         AND u.estado = 1"
+    );
+
+    $consulta->execute([$idSeleccionado]);
+}
+
+$idEstudiante = $consulta->fetchColumn();
+
+if (!$idEstudiante) {
+    throw new DomainException(
+        'El estudiante no existe o esta inactivo.'
+    );
+}
+
 
     // Comprobar que el periodo este activo.
 
