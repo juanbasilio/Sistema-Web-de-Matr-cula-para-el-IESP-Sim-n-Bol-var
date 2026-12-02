@@ -241,3 +241,116 @@ ficticios en un entorno local.
 La validación definitiva del sistema requiere completar
 las pruebas pendientes y comprobar el funcionamiento
 integrado con las interfaces de usuario.
+
+
+## 15. Consolidación de evidencias funcionales
+
+### NEXO – Sistema Web de Matrícula
+
+Fecha de pruebas: 01/12/2026.
+
+Las siguientes evidencias corresponden a las pruebas
+realizadas durante el desarrollo del backend del sistema.
+
+### 15.1. Base de datos
+
+| Evidencia | Resultado obtenido |
+|---|---|
+| EV-BE-01 | Conexión exitosa mediante PDO. |
+| EV-BE-02 | Tres usuarios de prueba registrados. |
+| EV-BE-37 | Consulta de horarios registrados en MySQL. |
+
+### 15.2. Autenticación y seguridad
+
+| Evidencia | Resultado obtenido |
+|---|---|
+| EV-BE-03 | Contraseñas almacenadas mediante hash bcrypt. |
+| EV-BE-05 | Rechazo de credenciales incorrectas. |
+| EV-BE-06 | Inicio de sesión del administrador. |
+| EV-BE-07 | Inicio de sesión del personal de matrícula. |
+| EV-BE-08 | Inicio de sesión del estudiante. |
+| EV-BE-09 | Acceso denegado por falta de permisos. |
+| EV-BE-10 | Restricción de acceso sin sesión activa. |
+| EV-BE-11 | Acceso exclusivo del administrador. |
+| EV-BE-12 | Bloqueo temporal por intentos fallidos. |
+
+### 15.3. Módulo de matrícula
+
+| Evidencia | Resultado obtenido |
+|---|---|
+| EV-BE-13 | Consulta de cursos disponibles. |
+| EV-BE-14 | Registro exitoso de matrícula. HTTP 201. |
+| EV-BE-15 | Consulta de matrícula pendiente. |
+| EV-BE-16 | Rechazo de matrícula duplicada. HTTP 400. |
+| EV-BE-18 | Consulta del detalle de matrícula. HTTP 200. |
+| EV-BE-20 | Consulta de matrícula aprobada. |
+| EV-BE-21 | Matrícula observada con motivo registrado. |
+| EV-BE-26 | Registro de matrícula por usuario autorizado. |
+| EV-BE-27 | Rechazo de cruces de horarios. HTTP 400. |
+| EV-BE-36 | Rechazo de horarios no disponibles. HTTP 400. |
+| EV-BE-41 | Registro válido después de corregir horarios. HTTP 201. |
+
+### 15.4. Gestión académica
+
+| Evidencia | Resultado obtenido |
+|---|---|
+| EV-BE-25 | Consulta de estudiantes registrados. |
+| EV-BE-29 | Estudiante actualizado correctamente. HTTP 200. |
+| EV-BE-30 | Cambio de estado del estudiante. HTTP 200. |
+| EV-BE-31 | Curso registrado correctamente. HTTP 201. |
+| EV-BE-32 | Periodo registrado correctamente. HTTP 201. |
+| EV-BE-33 | Horario registrado correctamente. HTTP 201. |
+| EV-BE-34 | Rechazo de datos duplicados. HTTP 409. |
+| EV-BE-39 | Rechazo de cruces de aula. HTTP 409. |
+| EV-BE-40 | Rechazo de cambio de estado sin modificaciones. HTTP 409. |
+
+### 15.5. Reportes
+
+| Evidencia | Resultado obtenido |
+|---|---|
+| EV-BE-22 | Reporte general de matrículas generado. |
+| EV-BE-23 | Vista previa de impresión generada. |
+| EV-BE-24 | Restricción de acceso al reporte. |
+| EV-BE-38 | Reporte actualizado con matrículas aprobadas y observadas. |
+
+## 16. Balance de casos principales
+
+| Estado | Cantidad |
+|---|---:|
+| Aprobadas | 10 |
+| Parciales | 1 |
+| Pendientes | 1 |
+| Total | 12 |
+
+Porcentaje referencial de aprobación: 83.33 %.
+
+Este porcentaje corresponde a los casos principales
+del plan de pruebas y no representa la validación
+completa de todas las funcionalidades.
+
+## 17. Observaciones finales
+
+Las pruebas fueron realizadas utilizando datos ficticios
+en un entorno local mediante XAMPP.
+
+Los resultados obtenidos respaldan el funcionamiento
+de las principales operaciones del backend.
+
+Las capturas fueron revisadas durante el desarrollo.
+Su consolidación como archivos gráficos se encuentra
+parcialmente pendiente.
+
+Se requiere completar las pruebas complementarias
+de seguridad y la integración definitiva del frontend.
+
+## 18. Conclusión
+
+NEXO cuenta con los módulos principales de autenticación,
+gestión académica, matrícula y reportes implementados.
+
+Las pruebas realizadas permiten demostrar el funcionamiento
+de las principales reglas de negocio, la conexión con
+la base de datos y los mecanismos de validación.
+
+El sistema se encuentra en la etapa final de integración
+y validación funcional.
