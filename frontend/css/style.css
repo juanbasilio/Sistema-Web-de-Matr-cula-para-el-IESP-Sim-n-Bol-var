@@ -1,0 +1,2280 @@
+
+/* =================================
+   NEXO - IDENTIDAD VISUAL FIGMA
+================================= */
+
+:root {
+    --nexo-azul: #0d1b30;
+    --nexo-naranja: #ff571c;
+    --nexo-fondo: #f3f4f8;
+    --nexo-blanco: #ffffff;
+    --nexo-texto: #647084;
+}
+
+/* INICIO DE SESIÓN */
+
+body.nexo-login {
+    background: var(--nexo-fondo);
+    color: var(--nexo-azul);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.login-contenedor {
+    max-width: 500px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: var(--nexo-blanco);
+    overflow: hidden;
+}
+
+.login-encabezado {
+    position: relative;
+    overflow: hidden;
+    background: var(--nexo-azul);
+    padding: 28px 30px 65px;
+    color: white;
+}
+
+.login-encabezado::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: var(--nexo-naranja);
+    top: -65px;
+    right: -65px;
+}
+
+.login-encabezado::after {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    right: 0;
+    bottom: 25px;
+}
+
+.login-encabezado > * {
+    position: relative;
+    z-index: 1;
+}
+
+.login-volver {
+    display: inline-block;
+    color: white;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.login-encabezado h1 {
+    margin: 20px 0 15px;
+    font-size: 42px;
+    letter-spacing: 8px;
+}
+
+.login-encabezado h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.login-encabezado p {
+    color: #c5cbd5;
+    font-size: 16px;
+}
+
+/* CONTENIDO BLANCO */
+
+.nexo-login .login-contenido {
+    display: block;
+    position: relative;
+    min-height: auto;
+    margin-top: -30px;
+    padding: 30px;
+    background: white;
+    border-radius: 35px 35px 0 0;
+    text-align: left;
+}
+
+.login-contenido h2 {
+    color: var(--nexo-azul);
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* FORMULARIO */
+
+.login-contenido form {
+    max-width: none;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    gap: 10px;
+}
+
+.login-contenido form label {
+    color: var(--nexo-azul);
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.login-contenido form input {
+    width: 100%;
+    background: var(--nexo-fondo);
+    border: 2px solid #dce1e9;
+    padding: 17px;
+    border-radius: 14px;
+    font-size: 16px;
+}
+
+.login-contenido form input:focus {
+    border-color: var(--nexo-naranja);
+    outline: none;
+}
+
+.login-recuperar {
+    color: var(--nexo-naranja);
+    font-weight: bold;
+    font-size: 14px;
+    text-align: right;
+    margin-top: 8px;
+}
+
+.login-contenido form button {
+    background: var(--nexo-naranja);
+    border-radius: 14px;
+    padding: 18px;
+    color: white;
+    font-size: 17px;
+}
+
+.login-contenido form button:hover {
+    background: #e84912;
+}
+
+/* SEPARADOR */
+
+.login-separador {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--nexo-texto);
+    margin: 22px 0;
+}
+
+.login-separador::before,
+.login-separador::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #dce1e9;
+}
+
+/* CREAR CUENTA */
+
+.login-crear {
+    width: 100%;
+    border: 2px solid var(--nexo-azul);
+    border-radius: 14px;
+    padding: 16px;
+    background: white;
+    color: var(--nexo-azul);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.login-crear:disabled {
+    cursor: not-allowed;
+}
+
+/* MENSAJES DE ERROR */
+
+.login-contenido .login-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* COMPUTADORAS */
+
+@media (min-width: 768px) {
+    body.nexo-login {
+        padding: 30px 20px;
+    }
+
+    .login-contenedor {
+        min-height: 850px;
+        border-radius: 25px;
+        box-shadow: 0 10px 40px rgba(13, 27, 48, 0.12);
+    }
+}
+
+
+/* AJUSTES DEL FORMULARIO NEXO */
+
+.nexo-login * {
+    box-sizing: border-box;
+}
+
+.nexo-login .login-contenido form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+}
+
+.nexo-login .login-contenido form label {
+    display: block;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nexo-login .login-contenido form input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 16px;
+}
+
+.nexo-login .login-contenido form input[type="hidden"] {
+    display: none;
+}
+
+.nexo-login .login-recuperar {
+    display: block;
+    width: 100%;
+    text-align: right;
+    margin: 8px 0;
+}
+
+.nexo-login .login-contenido form button {
+    display: block;
+    width: 100%;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0;
+}
+
+
+/* =================================
+   NEXO - PÁGINA DE INICIO FIGMA
+================================= */
+
+body.nexo-inicio {
+    background: #f3f4f8;
+    color: #0d1b30;
+    font-family: Arial, sans-serif;
+    padding-bottom: 95px;
+}
+
+.nexo-inicio * {
+    box-sizing: border-box;
+}
+
+/* ENCABEZADO */
+
+.inicio-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #0d1b30;
+    padding: 20px 5%;
+}
+
+.inicio-logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: white;
+}
+
+.inicio-logo span {
+    color: #ff571c;
+}
+
+.inicio-usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.inicio-acceso {
+    color: white;
+    background: #293649;
+    border: 1px solid #647084;
+    padding: 12px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.inicio-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background: #ff571c;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTENIDO */
+
+.nexo-inicio .inicio-contenido {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    min-height: auto;
+    padding: 25px;
+    text-align: left;
+}
+
+/* BANNER PRINCIPAL */
+
+.inicio-banner {
+    position: relative;
+    overflow: hidden;
+    background: #0d1b30;
+    border-radius: 25px;
+    padding: 35px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.inicio-banner::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    background: #ff571c;
+    border-radius: 50%;
+    top: -100px;
+    right: -60px;
+}
+
+.inicio-banner::after {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 50%;
+    bottom: -50px;
+    right: 0;
+}
+
+.inicio-banner > * {
+    position: relative;
+    z-index: 1;
+}
+
+.inicio-etiqueta {
+    display: inline-block;
+    background: #ff571c;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.inicio-banner h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.inicio-banner h1 span {
+    color: #ff571c;
+}
+
+.nexo-inicio .inicio-banner a {
+    background: white;
+    color: #0d1b30;
+    padding: 14px 22px;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+/* SECCIONES */
+
+.inicio-seccion {
+    margin-bottom: 30px;
+}
+
+.inicio-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.nexo-inicio .inicio-titulo h2 {
+    font-size: 25px;
+    color: #0d1b30;
+    margin: 0;
+}
+
+/* TARJETAS */
+
+.inicio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.programa-tarjeta {
+    background: white;
+    padding: 15px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+}
+
+.programa-foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    background: #e7ebf4;
+    border-radius: 15px;
+    color: #647084;
+    font-size: 15px;
+}
+
+.programa-tarjeta h3 {
+    margin: 15px 0 10px;
+    font-size: 21px;
+    color: #0d1b30;
+}
+
+.nexo-inicio .programa-tarjeta a {
+    display: inline-block;
+    background: transparent;
+    color: #ff571c;
+    padding: 0;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.nexo-inicio .programa-tarjeta a:hover {
+    color: #d64410;
+}
+
+/* NAVEGACIÓN INFERIOR */
+
+.inicio-navegacion {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: white;
+    padding: 12px 5px;
+    border-top: 1px solid #dce1e9;
+    z-index: 100;
+}
+
+.inicio-navegacion a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: #647084;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.inicio-navegacion a span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: #dce1e9;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.inicio-navegacion .nav-activo {
+    color: #0d1b30;
+}
+
+.inicio-navegacion .nav-activo span {
+    background: #ff571c;
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .inicio-header {
+        padding: 15px;
+    }
+
+    .inicio-logo {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+    .inicio-acceso {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .inicio-avatar {
+        width: 35px;
+        height: 35px;
+    }
+
+    .nexo-inicio .inicio-contenido {
+        padding: 15px;
+    }
+
+    .inicio-banner {
+        padding: 20px;
+    }
+
+    .inicio-banner h1 {
+        font-size: 25px;
+    }
+
+    .inicio-banner::before {
+        width: 170px;
+        height: 170px;
+    }
+
+    .nexo-inicio .inicio-titulo h2 {
+        font-size: 21px;
+    }
+
+    .inicio-grid {
+        gap: 12px;
+    }
+
+    .programa-tarjeta {
+        padding: 10px;
+        border-radius: 18px;
+    }
+
+    .programa-foto {
+        height: 110px;
+    }
+
+    .programa-tarjeta h3 {
+        font-size: 16px;
+    }
+
+    .nexo-inicio .programa-tarjeta a {
+        font-size: 13px;
+    }
+
+    .inicio-navegacion a {
+        font-size: 11px;
+    }
+}
+
+
+/* =================================
+   NEXO - PROGRAMAS ACADÉMICOS
+================================= */
+
+.nexo-programas .programas-volver {
+    display: inline-block;
+    background: white;
+    color: #0d1b30;
+    border: 1px solid #dce1e9;
+    border-radius: 30px;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.nexo-programas .programas-titulo {
+    font-size: 32px;
+    color: #0d1b30;
+    margin-bottom: 20px;
+}
+
+/* FILTROS */
+
+.programas-filtros {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.programas-filtros .filtro {
+    background: white;
+    color: #0d1b30;
+    border: 1px solid #dce1e9;
+    border-radius: 30px;
+    padding: 13px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.programas-filtros .filtro.activo {
+    background: #0d1b30;
+    color: white;
+    border-color: #0d1b30;
+}
+
+.programas-filtros .filtro:hover {
+    border-color: #ff571c;
+}
+
+/* TARJETAS */
+
+.nexo-programas .programa-tarjeta {
+    display: flex;
+    flex-direction: column;
+}
+
+.nexo-programas .programa-tarjeta[hidden] {
+    display: none;
+}
+
+.nexo-programas .programa-detalles {
+    color: #647084;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 15px;
+}
+
+.nexo-programas .programa-matricular {
+    display: block;
+    background: #0d1b30;
+    color: white;
+    width: 100%;
+    padding: 15px 10px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.nexo-programas .programa-matricular:hover {
+    background: #293649;
+    color: white;
+}
+
+/* CONTINUAR MATRÍCULA */
+
+.nexo-programas .programas-continuar {
+    display: block;
+    width: 100%;
+    background: #ff571c;
+    color: white;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.nexo-programas .programas-continuar:hover {
+    background: #e84912;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nexo-programas .programas-titulo {
+        font-size: 28px;
+    }
+
+    .programas-filtros .filtro {
+        font-size: 13px;
+        padding: 12px 16px;
+    }
+
+    .nexo-programas .programa-matricular {
+        font-size: 14px;
+    }
+
+    .nexo-programas .programa-detalles {
+        font-size: 13px;
+    }
+}
+
+
+/* CORRECCIÓN DE BOTONES DE PROGRAMAS */
+
+.nexo-programas .programa-tarjeta a.programa-matricular {
+    display: block;
+    width: 100%;
+    background: #0d1b30;
+    color: white;
+    padding: 15px 10px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.nexo-programas .programa-tarjeta a.programa-matricular:hover {
+    background: #293649;
+    color: white;
+}
+
+.nexo-programas .programas-continuar {
+    text-decoration: none;
+}
+
+
+/* =================================
+   NEXO - MI MATRÍCULA
+================================= */
+
+.nexo-matricula .matricula-volver {
+    display: inline-block;
+    background: white;
+    color: #0d1b30;
+    border: 1px solid #dce1e9;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.nexo-matricula .matricula-titulo {
+    color: #0d1b30;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* FILTROS */
+
+.matricula-filtros {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.matricula-filtros .filtro {
+    background: white;
+    color: #0d1b30;
+    border: 1px solid #dce1e9;
+    padding: 13px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.matricula-filtros .filtro.activo {
+    background: #0d1b30;
+    color: white;
+}
+
+/* TARJETAS */
+
+.matricula-tarjeta {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 20px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+}
+
+.matricula-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    background: #e7ebf4;
+    border-radius: 15px;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.matricula-tarjeta h3 {
+    color: #0d1b30;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.nexo-matricula .matricula-tarjeta p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #647084;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* ESTADOS */
+
+.matricula-estado {
+    display: block;
+    background: #0d1b30;
+    color: white;
+    padding: 13px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.matricula-estado.aprobada {
+    background: #15803d;
+}
+
+.matricula-estado.pendiente {
+    background: #a16207;
+}
+
+.matricula-estado.observada {
+    background: #b91c1c;
+}
+
+/* SOLICITUDES */
+
+.matricula-listado {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    margin-top: 30px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+}
+
+.nexo-matricula .matricula-listado h2 {
+    font-size: 25px;
+    color: #0d1b30;
+    margin-bottom: 20px;
+}
+
+.nexo-matricula .matricula-listado p {
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+.matricula-registro {
+    border: 1px solid #dce1e9;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.matricula-registro[hidden],
+#sinResultados[hidden] {
+    display: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nexo-matricula .matricula-titulo {
+        font-size: 28px;
+    }
+
+    .matricula-tarjeta {
+        padding: 12px;
+        border-radius: 18px;
+    }
+
+    .matricula-icono {
+        height: 100px;
+        font-size: 32px;
+    }
+
+    .matricula-tarjeta h3 {
+        font-size: 16px;
+    }
+
+    .nexo-matricula .matricula-tarjeta p {
+        font-size: 13px;
+    }
+
+    .matricula-estado {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .matricula-filtros .filtro {
+        padding: 11px 15px;
+        font-size: 13px;
+    }
+
+    .matricula-listado {
+        padding: 15px;
+    }
+}
+
+
+/* =================================
+   NEXO - PANEL DEL ESTUDIANTE
+================================= */
+
+.nexo-estudiante .inicio-banner p {
+    color: #dce1e9;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.nexo-estudiante .inicio-banner h1 {
+    overflow-wrap: anywhere;
+}
+
+.estudiante-tarjeta {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 22px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+}
+
+.estudiante-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    background: #e7ebf4;
+    border-radius: 15px;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.estudiante-tarjeta h3 {
+    color: #0d1b30;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.nexo-estudiante .estudiante-tarjeta p {
+    font-size: 15px;
+    color: #647084;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.nexo-estudiante .estudiante-tarjeta a {
+    display: block;
+    width: 100%;
+    background: #0d1b30;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.nexo-estudiante .estudiante-tarjeta a:hover {
+    background: #ff571c;
+}
+
+.estudiante-pendiente {
+    display: block;
+    background: #e7ebf4;
+    color: #647084;
+    padding: 12px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+@media (max-width: 600px) {
+
+    .estudiante-tarjeta {
+        padding: 12px;
+        border-radius: 18px;
+    }
+
+    .estudiante-icono {
+        height: 100px;
+        font-size: 35px;
+    }
+
+    .estudiante-tarjeta h3 {
+        font-size: 16px;
+    }
+
+    .nexo-estudiante .estudiante-tarjeta p {
+        font-size: 13px;
+    }
+
+    .nexo-estudiante .estudiante-tarjeta a {
+        font-size: 13px;
+    }
+}
+
+
+/* =================================
+   NEXO - MI CUENTA
+================================= */
+
+.nexo-cuenta .inicio-contenido {
+    max-width: 800px;
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+/* VOLVER AL INICIO */
+
+.nexo-cuenta .cuenta-volver {
+    align-self: flex-start;
+    display: inline-block;
+    background: white;
+    color: #0d1b30;
+    border: 1px solid #dce1e9;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+.nexo-cuenta .cuenta-titulo {
+    font-size: 32px;
+    color: #0d1b30;
+    margin-bottom: 25px;
+}
+
+/* PERFIL DEL ESTUDIANTE */
+
+.cuenta-perfil {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+    margin-bottom: 25px;
+}
+
+.cuenta-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #ff571c;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.cuenta-datos {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.cuenta-datos h3 {
+    color: #0d1b30;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.nexo-cuenta .cuenta-datos p {
+    color: #647084;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.cuenta-datos span {
+    color: #ff571c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* OPCIONES DE CUENTA */
+
+.cuenta-opciones {
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+    margin-bottom: 30px;
+}
+
+.nexo-cuenta .cuenta-opciones a,
+.cuenta-opcion-pendiente {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 22px;
+    background: white;
+    color: #0d1b30;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 0;
+    border-bottom: 1px solid #dce1e9;
+}
+
+.nexo-cuenta .cuenta-opciones a:hover {
+    background: #f3f4f8;
+}
+
+.cuenta-opcion-pendiente:last-child {
+    border-bottom: none;
+}
+
+.cuenta-opcion-pendiente small {
+    color: #647084;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* CERRAR SESIÓN */
+
+.nexo-cuenta .cuenta-cerrar {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    margin-top: auto;
+}
+
+.nexo-cuenta .cuenta-cerrar button {
+    width: 100%;
+    background: white;
+    color: #dc2626;
+    border: 2px solid #dc2626;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 18px;
+}
+
+.nexo-cuenta .cuenta-cerrar button:disabled {
+    cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nexo-cuenta .cuenta-titulo {
+        font-size: 28px;
+    }
+
+    .cuenta-perfil {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .cuenta-avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .cuenta-datos h3 {
+        font-size: 17px;
+    }
+
+    .nexo-cuenta .cuenta-datos p {
+        font-size: 13px;
+    }
+
+    .nexo-cuenta .cuenta-opciones a,
+    .cuenta-opcion-pendiente {
+        padding: 18px;
+        font-size: 15px;
+    }
+}
+
+
+/* =================================
+   NEXO - GESTIÓN ADMINISTRATIVA
+================================= */
+
+.nexo-gestion {
+    padding-bottom: 0 !important;
+}
+
+.nexo-gestion .gestion-volver {
+    display: inline-block;
+    background: white;
+    color: #0d1b30;
+    padding: 12px 22px;
+    border: 1px solid #dce1e9;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.nexo-gestion .gestion-titulo {
+    font-size: 32px;
+    color: #0d1b30;
+    margin-bottom: 25px;
+}
+
+.gestion-seccion {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+    margin-bottom: 25px;
+}
+
+.gestion-seccion h3 {
+    font-size: 23px;
+    color: #0d1b30;
+    margin-bottom: 20px;
+}
+
+/* FORMULARIOS */
+
+.nexo-gestion .gestion-seccion form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 650px;
+    padding: 0;
+    gap: 12px;
+    box-shadow: none;
+}
+
+.nexo-gestion form label {
+    font-weight: bold;
+    color: #0d1b30;
+}
+
+.nexo-gestion form input,
+.nexo-gestion form select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    background: #f3f4f8;
+    padding: 14px;
+    border: 1px solid #dce1e9;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.nexo-gestion form input[type="hidden"] {
+    display: none;
+}
+
+.nexo-gestion form input:focus,
+.nexo-gestion form select:focus {
+    outline: 2px solid #ff571c;
+}
+
+.gestion-botones {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.nexo-gestion .gestion-botones button {
+    flex: 1;
+    background: #ff571c;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nexo-gestion .gestion-botones button:hover {
+    background: #e84912;
+}
+
+.nexo-gestion .gestion-botones button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.nexo-gestion #btnCancelar {
+    background: #647084;
+}
+
+.nexo-gestion #mensaje {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* BUSCADOR */
+
+.gestion-buscador {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px;
+    font-size: 15px;
+    border: 1px solid #dce1e9;
+    border-radius: 10px;
+    background: #f3f4f8;
+    margin-bottom: 20px;
+}
+
+/* TABLAS */
+
+.gestion-tabla {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.gestion-tabla table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.gestion-tabla th {
+    background: #0d1b30;
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+
+.gestion-tabla td {
+    padding: 15px;
+    border-bottom: 1px solid #dce1e9;
+    text-align: left;
+}
+
+.gestion-tabla tbody tr:nth-child(even) {
+    background: #f3f4f8;
+}
+
+.gestion-tabla tbody tr:hover {
+    background: #e7ebf4;
+}
+
+/* BOTONES DE ACCIONES */
+
+.gestion-tabla button {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    margin: 3px;
+    cursor: pointer;
+}
+
+.btn-editar {
+    background: #0d1b30;
+}
+
+.btn-desactivar {
+    background: #dc2626;
+}
+
+.btn-activar {
+    background: #15803d;
+}
+
+/* ESTADOS */
+
+.curso-activo {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.curso-inactivo {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.gestion-footer {
+    background: #0d1b30;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nexo-gestion .gestion-titulo {
+        font-size: 26px;
+    }
+
+    .gestion-seccion {
+        padding: 15px;
+        border-radius: 16px;
+    }
+
+    .gestion-seccion h3 {
+        font-size: 20px;
+    }
+
+    .gestion-botones {
+        flex-direction: column;
+    }
+
+    .gestion-tabla th,
+    .gestion-tabla td {
+        padding: 10px;
+    }
+}
+
+
+/* =================================
+   NEXO - PANEL DEL ADMINISTRADOR
+================================= */
+
+body.nexo-admin {
+    margin: 0;
+    padding-bottom: 0;
+    background: #f3f4f8;
+    color: #0d1b30;
+    font-family: Arial, sans-serif;
+}
+
+.nexo-admin * {
+    box-sizing: border-box;
+}
+
+.nexo-admin .inicio-banner p {
+    color: #dce1e9;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+.nexo-admin .inicio-banner h1 {
+    overflow-wrap: anywhere;
+}
+
+/* TARJETAS ADMINISTRATIVAS */
+
+.admin-tarjeta {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 22px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+}
+
+.admin-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    background: #e7ebf4;
+    border-radius: 15px;
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.admin-tarjeta h3 {
+    color: #0d1b30;
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.nexo-admin .admin-tarjeta p {
+    color: #647084;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 20px;
+}
+
+/* BOTONES */
+
+.nexo-admin .admin-tarjeta a {
+    display: block;
+    width: 100%;
+    background: #0d1b30;
+    color: white;
+    padding: 15px 10px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: auto;
+    transition: background 0.2s;
+}
+
+.nexo-admin .admin-tarjeta a:hover {
+    background: #ff571c;
+}
+
+.admin-pendiente {
+    display: block;
+    background: #e7ebf4;
+    color: #647084;
+    padding: 15px 10px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: auto;
+}
+
+/* CERRAR SESIÓN */
+
+.nexo-admin .admin-cerrar {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.nexo-admin .admin-cerrar button {
+    display: block;
+    width: 100%;
+    background: white;
+    color: #dc2626;
+    border: 2px solid #dc2626;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nexo-admin .admin-cerrar button:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nexo-admin .inicio-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .admin-tarjeta {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    .admin-icono {
+        height: 100px;
+        font-size: 35px;
+    }
+
+    .admin-tarjeta h3 {
+        font-size: 18px;
+    }
+
+    .nexo-admin .admin-tarjeta p {
+        font-size: 14px;
+    }
+
+    .nexo-admin .inicio-banner p {
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   NEXO - SOLICITUD DE MATRÍCULA
+================================= */
+
+.nexo-solicitud .solicitud-volver {
+    display: inline-block;
+    background: white;
+    color: #0d1b30;
+    padding: 12px 22px;
+    border: 1px solid #dce1e9;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.nexo-solicitud .solicitud-titulo {
+    color: #0d1b30;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.nexo-solicitud .solicitud-descripcion {
+    color: #647084;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* FORMULARIO */
+
+.nexo-solicitud #formSolicitud {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: none;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    gap: 20px;
+}
+
+.solicitud-seccion {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+}
+
+.nexo-solicitud form label {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    color: #0d1b30;
+    margin-bottom: 12px;
+}
+
+.nexo-solicitud form select {
+    width: 100%;
+    background: #f3f4f8;
+    padding: 15px;
+    border: 1px solid #dce1e9;
+    border-radius: 12px;
+    color: #0d1b30;
+    font-size: 16px;
+}
+
+.nexo-solicitud form select:focus {
+    outline: 2px solid #ff571c;
+}
+
+.nexo-solicitud h3 {
+    color: #0d1b30;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* CURSOS DISPONIBLES */
+
+.nexo-solicitud #listaCursos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    color: #647084;
+}
+
+.solicitud-curso {
+    background: white;
+    padding: 22px;
+    border: 2px solid #dce1e9;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.05);
+}
+
+.solicitud-curso.seleccionado {
+    border-color: #ff571c;
+    background: #fff8f4;
+}
+
+.solicitud-curso-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid #dce1e9;
+    margin-bottom: 15px;
+}
+
+.solicitud-curso-header h3 {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+}
+
+.nexo-solicitud .solicitud-curso input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    accent-color: #ff571c;
+    cursor: pointer;
+}
+
+.nexo-solicitud .solicitud-curso p {
+    font-size: 15px;
+    color: #647084;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* RESUMEN */
+
+.solicitud-resumen {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid #dce1e9;
+    font-size: 16px;
+}
+
+.solicitud-resumen strong {
+    color: #0d1b30;
+    font-size: 20px;
+}
+
+.nexo-solicitud #mensajeSolicitud {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* BOTÓN ENVIAR */
+
+.nexo-solicitud #btnEnviar {
+    width: 100%;
+    padding: 18px;
+    background: #ff571c;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nexo-solicitud #btnEnviar:hover {
+    background: #e84912;
+}
+
+.nexo-solicitud #btnEnviar:disabled {
+    background: #a8b0bd;
+    cursor: not-allowed;
+}
+
+.nexo-solicitud #verMatricula {
+    display: block;
+    background: #0d1b30;
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.nexo-solicitud #verMatricula[hidden] {
+    display: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .nexo-solicitud .solicitud-titulo {
+        font-size: 27px;
+    }
+
+    .nexo-solicitud #listaCursos {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .solicitud-seccion {
+        padding: 18px;
+    }
+
+    .solicitud-curso {
+        padding: 16px;
+    }
+
+    .solicitud-curso-header h3 {
+        font-size: 18px;
+    }
+
+    .nexo-solicitud #btnEnviar {
+        font-size: 15px;
+    }
+}
+
+
+/* =================================
+   NEXO - GESTIÓN DE MATRÍCULAS
+================================= */
+
+.mat-admin-indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.mat-admin-indicadores article {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+    border-left: 5px solid #0d1b30;
+}
+
+.mat-admin-indicadores span {
+    display: block;
+    color: #647084;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.mat-admin-indicadores strong {
+    display: block;
+    color: #0d1b30;
+    font-size: 34px;
+}
+
+.mat-admin-indicadores article:nth-child(2) {
+    border-color: #eab308;
+}
+
+.mat-admin-indicadores article:nth-child(3) {
+    border-color: #15803d;
+}
+
+.mat-admin-indicadores article:nth-child(4) {
+    border-color: #b91c1c;
+}
+
+#totalPendientes {
+    color: #a16207;
+}
+
+#totalAprobadas {
+    color: #15803d;
+}
+
+#totalObservadas {
+    color: #b91c1c;
+}
+
+/* FILTROS */
+
+.mat-admin-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.mat-admin-filtros input,
+.mat-admin-filtros select {
+    padding: 13px;
+    border: 1px solid #dce1e9;
+    border-radius: 10px;
+    background: #f3f4f8;
+    color: #0d1b30;
+    font-size: 15px;
+}
+
+.mat-admin-filtros input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.nexo-matriculas-admin button {
+    border: none;
+    border-radius: 9px;
+    padding: 10px 15px;
+    background: #0d1b30;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.nexo-matriculas-admin button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* TABLA */
+
+.mat-admin-tabla {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.mat-admin-tabla table {
+    min-width: 850px;
+    width: 100%;
+}
+
+.mat-admin-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.nexo-matriculas-admin .mat-btn-detalle {
+    background: #0d1b30;
+}
+
+.nexo-matriculas-admin .mat-btn-aprobar {
+    background: #15803d;
+}
+
+.nexo-matriculas-admin .mat-btn-observar {
+    background: #b91c1c;
+}
+
+.mat-estado {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.mat-pendiente {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.mat-aprobada {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.mat-observada {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+#mensajeMatriculas {
+    font-size: 15px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* VENTANAS MODALES */
+
+.mat-admin-modal {
+    border: none;
+    border-radius: 22px;
+    width: min(600px, 92vw);
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 28px;
+    margin: auto;
+    color: #0d1b30;
+    background: white;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.2);
+}
+
+.mat-admin-modal::backdrop {
+    background: rgba(13,27,48,0.65);
+}
+
+.mat-admin-modal h2 {
+    margin-bottom: 18px;
+}
+
+.mat-admin-modal h3 {
+    margin: 20px 0 15px;
+}
+
+.mat-admin-modal p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.mat-admin-modal label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.mat-admin-modal textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #dce1e9;
+    border-radius: 12px;
+    padding: 14px;
+    font: inherit;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.mat-admin-modal form {
+    width: 100%;
+    max-width: none;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.mat-admin-curso {
+    background: #f3f4f8;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+#mensajeObservacion {
+    color: #b91c1c;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .mat-admin-indicadores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .mat-admin-indicadores article {
+        padding: 15px;
+    }
+
+    .mat-admin-indicadores strong {
+        font-size: 26px;
+    }
+
+    .mat-admin-filtros {
+        flex-direction: column;
+    }
+
+    .mat-admin-filtros input {
+        min-width: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .mat-admin-modal {
+        padding: 18px;
+        box-sizing: border-box;
+    }
+}
+
+
+/* =================================
+   NEXO - PANEL DEL PERSONAL
+================================= */
+
+.personal-bienvenida {
+    background: #0d1b30;
+    color: white;
+    padding: 35px;
+    border-radius: 22px;
+    margin-bottom: 30px;
+}
+
+.personal-bienvenida span {
+    color: #ff571c;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.personal-bienvenida h1 {
+    font-size: 30px;
+    margin: 15px 0;
+    color: white;
+}
+
+.personal-bienvenida p {
+    color: #dce1e9;
+    line-height: 1.6;
+}
+
+.personal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.personal-grid .admin-tarjeta {
+    background: white;
+    padding: 28px;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(13,27,48,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.personal-icono {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.personal-grid h2 {
+    color: #0d1b30;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.personal-grid p {
+    color: #647084;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.personal-grid a {
+    display: inline-block;
+    background: #ff571c;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.personal-grid a:hover {
+    background: #e84912;
+}
+
+.personal-logout {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin: 30px 0;
+}
+
+.personal-logout button {
+    background: #b91c1c;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 650px) {
+
+    .personal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-bienvenida {
+        padding: 25px;
+    }
+
+    .personal-bienvenida h1 {
+        font-size: 25px;
+    }
+}
+
+
+/* =================================
+   NEXO - ESTADOS DE MATRÍCULA
+================================= */
+
+.matricula-nueva {
+    display: inline-block;
+    background: #ff571c;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px 0 25px;
+}
+
+.matricula-nueva:hover {
+    background: #e84912;
+}
+
+.matricula-aviso {
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 18px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.matricula-aviso strong {
+    font-size: 16px;
+}
+
+.matricula-aviso p {
+    margin: 8px 0 0;
+    color: inherit;
+}
+
+.aviso-pendiente {
+    background: #fef3c7;
+    color: #92400e;
+    border-left: 4px solid #eab308;
+}
+
+.aviso-aprobada {
+    background: #dcfce7;
+    color: #166534;
+    border-left: 4px solid #15803d;
+}
+
+.aviso-observada {
+    background: #fee2e2;
+    color: #991b1b;
+    border-left: 4px solid #b91c1c;
+}
+
+.nexo-matricula .matricula-registro[hidden] {
+    display: none;
+}
