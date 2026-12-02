@@ -24,7 +24,7 @@ function responder($success, $mensaje, $codigo = 200)
     ], JSON_UNESCAPED_UNICODE));
 }
 
-function horaValida($hora): bool
+function horaValida(mixed $hora): bool
 {
     return is_string($hora) &&
         preg_match(

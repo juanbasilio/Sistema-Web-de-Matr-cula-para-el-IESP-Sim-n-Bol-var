@@ -14,7 +14,7 @@ verificarRol([
 
 header('Content-Type: application/json; charset=utf-8');
 
-function responder($success, $mensaje, $codigo = 200)
+function responder(bool $success, string $mensaje, int $codigo = 200): void
 {
     http_response_code($codigo);
 
@@ -24,7 +24,7 @@ function responder($success, $mensaje, $codigo = 200)
     ], JSON_UNESCAPED_UNICODE));
 }
 
-function fechaValida($fecha): bool
+function fechaValida(mixed $fecha): bool
 {
     if (!is_string($fecha)) {
         return false;
