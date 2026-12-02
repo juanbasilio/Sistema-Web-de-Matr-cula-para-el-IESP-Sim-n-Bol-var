@@ -68,22 +68,24 @@ Las pruebas se realizan mediante:
 | Fallida | No se obtuvo el resultado esperado. |
 | Pendiente | La prueba todavía no se ha completado. |
 
+
 ## 6. Resultados de casos de prueba
 
-| Código | Caso de prueba | Resultado esperado | Estado |
+| Código | Caso de prueba | Resultado | Estado |
 |---|---|---|---|
 | CP01 | Inicio de sesión correcto | Acceso autorizado | Aprobada |
-| CP02 | Credenciales incorrectas | Rechazo del acceso | Aprobada |
-| CP03 | Campos obligatorios del estudiante | Validación de datos | Pendiente |
-| CP04 | Registro de matrícula | Solicitud en estado Pendiente | Parcial |
-| CP05 | Aprobación de matrícula | Estado Aprobada | Pendiente |
+| CP02 | Credenciales incorrectas | Acceso rechazado | Aprobada |
+| CP03 | Campos obligatorios del estudiante | Pendiente de comprobación | Pendiente |
+| CP04 | Registro de matrícula | HTTP 201 y estado Pendiente | Aprobada |
+| CP05 | Aprobación de matrícula | Estado Aprobada | Aprobada |
 | CP06 | Acceso sin permisos | Acceso denegado | Aprobada |
-| CP07 | Consulta de reporte | Reporte con datos registrados | Aprobada |
-| CP08 | Consulta de cursos y horarios | Información académica disponible | Pendiente |
-| CP09 | Consulta de estado de matrícula | Visualización del estado | Pendiente |
-| CP10 | Observación de matrícula | Estado Observada con motivo | Pendiente |
-| CP11 | Gestión de estudiantes | Registro, consulta y modificación | Parcial |
-| CP12 | Impresión del reporte | Impresión o guardado en PDF | Pendiente |
+| CP07 | Consulta de reporte | Reporte generado correctamente | Aprobada |
+| CP08 | Cursos y horarios | Consulta y registro comprobados | Aprobada |
+| CP09 | Consulta de estado | Estados recuperados correctamente | Aprobada |
+| CP10 | Observación de matrícula | Estado Observada con motivo | Aprobada |
+| CP11 | Gestión de estudiantes | Consulta, edición y cambio de estado | Parcial |
+| CP12 | Impresión de reporte | Vista de impresión generada | Aprobada |
+
 
 ## 7. Pruebas complementarias de seguridad
 
@@ -230,3 +232,65 @@ backend desarrollados.
 
 La validación definitiva se realizará después de completar
 la integración y ejecutar las pruebas funcionales restantes.
+
+
+
+## 15. Actualización de resultados
+
+### Fecha: 01/12/2026
+
+Durante las pruebas complementarias se obtuvieron
+los siguientes resultados:
+
+| Prueba | Resultado |
+|---|---|
+| Bloqueo por intentos fallidos | Aprobada |
+| Rechazo de datos duplicados | Aprobada |
+| Edición de estudiante | Aprobada |
+| Cambio de estado de estudiante | Aprobada |
+| Registro de curso | Aprobada |
+| Registro de periodo | Aprobada |
+| Registro de horario | Aprobada |
+| Rechazo de cruce de aula | Aprobada |
+| Matrícula por usuario autorizado | Aprobada |
+| Rechazo de matrícula duplicada | Aprobada |
+| Validación de cruces de horarios | Aprobada |
+| Consulta de detalle de matrícula | Aprobada |
+| Consulta de cursos disponibles | Aprobada |
+| Reporte actualizado | Aprobada |
+| Vista de impresión | Aprobada |
+
+## 16. Balance de casos principales
+
+- Casos principales: 12.
+- Casos aprobados: 10.
+- Casos parciales: 1.
+- Casos pendientes: 1.
+
+Los resultados corresponden a las pruebas realizadas
+en el entorno local mediante XAMPP y las herramientas
+temporales de validación del backend.
+
+## 17. Validaciones pendientes
+
+- Registro inicial de estudiantes mediante formulario.
+- Campos obligatorios de estudiantes.
+- Invalidación de sesiones de usuarios desactivados.
+- Vencimiento automático del bloqueo de autenticación.
+- Pruebas complementarias de CSRF.
+- Validación completa de los permisos entre usuarios.
+- Integración con las interfaces definitivas.
+
+## 18. Conclusión actualizada
+
+Las pruebas realizadas demuestran el funcionamiento
+de las principales operaciones de autenticación,
+gestión académica, matrícula y reportes.
+
+El sistema permite registrar solicitudes, consultar
+sus estados, aprobarlas u observarlas y rechazar
+operaciones que incumplen las reglas de negocio.
+
+La aceptación definitiva requiere completar
+las validaciones pendientes y las pruebas integradas
+con el frontend.
