@@ -73,7 +73,7 @@ try {
     exit('Error al generar el reporte.');
 }
 
-function escapar($valor): string
+function escapar(mixed $valor): string
 {
     return htmlspecialchars(
         (string) $valor,
