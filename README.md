@@ -14,6 +14,7 @@ Sistema web desarrollado para digitalizar y optimizar el proceso de matrícula d
 
 ## Funcionalidades principales
 
+ evidencias-finales
 - Autenticación y control de roles.
 - Gestión de estudiantes.
 - Gestión de cursos.
@@ -24,6 +25,10 @@ Sistema web desarrollado para digitalizar y optimizar el proceso de matrícula d
 - Consulta de estados de matrícula.
 - Generación de reportes imprimibles.
 - Validación de duplicidades y cruces de horarios.
+- Basilio Huarachi Juan
+- Panta Camones Denzel
+- Ramos Risco Airam
+main
 
 ## Tecnologías utilizadas
 
