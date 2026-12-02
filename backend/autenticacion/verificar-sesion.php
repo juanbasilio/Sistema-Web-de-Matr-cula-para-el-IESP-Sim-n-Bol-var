@@ -23,6 +23,36 @@ function verificarSesion(): void
         http_response_code(401);
         exit('Debes iniciar sesion.');
     }
+
+    require __DIR__ . '/../config/conexion.php';
+
+    $consulta = $pdo->prepare(
+        "SELECT u.estado, u.id_rol, r.nombre AS rol
+         FROM usuarios u
+         INNER JOIN roles r
+            ON u.id_rol = r.id_rol
+         WHERE u.id_usuario = ?"
+    );
+
+    $consulta->execute([
+        $_SESSION['id_usuario']
+    ]);
+
+    $usuario = $consulta->fetch();
+
+    if (
+        !$usuario ||
+        (int) $usuario['estado'] !== 1 ||
+        (int) $usuario['id_rol'] !==
+            (int) ($_SESSION['id_rol'] ?? 0) ||
+        $usuario['rol'] !== ($_SESSION['rol'] ?? '')
+    ) {
+        $_SESSION = [];
+        session_destroy();
+
+        http_response_code(401);
+        exit('Sesion no valida. Inicia sesion nuevamente.');
+    }
 }
 
 function verificarRol(array $rolesPermitidos): void
