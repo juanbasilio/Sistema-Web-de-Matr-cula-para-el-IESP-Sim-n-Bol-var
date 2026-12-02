@@ -23,8 +23,6 @@ Diseñar e implementar un sistema web que facilite el registro, consulta y gesti
 - Basilio Huarachi Juan
 - Panta Camones Denzel
 - Ramos Risco Airam
-- Robles Kubo Maurizio
-- Roque Ambrosio Luis
 
 ## Tecnologías
 
