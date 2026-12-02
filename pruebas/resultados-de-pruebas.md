@@ -143,6 +143,7 @@ mediante los mensajes de autenticación y permisos.
 ## 10. Inventario de evidencias
 
 | Código | Descripción |
+ evidencias-finales
 |---|---|
 | EV-BE-01 | Conexión exitosa con MySQL |
 | EV-BE-02 | Usuarios de prueba |
@@ -354,3 +355,41 @@ la base de datos y los mecanismos de validación.
 
 El sistema se encuentra en la etapa final de integración
 y validación funcional.
+=======
+|---|---|
+| EV-BE-01 | Conexión exitosa con MySQL |
+| EV-BE-02 | Usuarios de prueba |
+| EV-BE-03 | Contraseñas protegidas mediante hash |
+| EV-BE-05 | Credenciales incorrectas |
+| EV-BE-06 | Acceso del administrador |
+| EV-BE-07 | Acceso del personal |
+| EV-BE-08 | Acceso del estudiante |
+| EV-BE-09 | Acceso denegado |
+| EV-BE-10 | Protección después del cierre de sesión |
+| EV-BE-11 | Acceso exclusivo del administrador |
+| EV-BE-12 | Bloqueo por intentos fallidos |
+| EV-BE-13 | Cursos disponibles |
+| EV-BE-14 | Registro de matrícula |
+| EV-BE-15 | Estado pendiente |
+| EV-BE-16 | Matrícula duplicada |
+| EV-BE-18 | Detalle de matrícula |
+| EV-BE-20 | Consulta de matrícula aprobada |
+| EV-BE-21 | Matrícula observada con motivo |
+| EV-BE-22 | Reporte general de matrículas |
+| EV-BE-23 | Vista de impresión |
+| EV-BE-24 | Restricción de acceso a reportes |
+| EV-BE-25 | Consulta de estudiantes |
+| EV-BE-26 | Matrícula por usuario autorizado |
+| EV-BE-27 | Validación de cruces de horarios |
+| EV-BE-29 | Edición de estudiante |
+| EV-BE-30 | Cambio de estado del estudiante |
+| EV-BE-31 | Registro de curso |
+| EV-BE-32 | Registro de periodo |
+| EV-BE-33 | Registro de horario |
+| EV-BE-34 | Rechazo de datos duplicados |
+| EV-BE-36 | Rechazo de horario no disponible |
+| EV-BE-37 | Horarios registrados en MySQL |
+| EV-BE-38 | Reporte actualizado |
+| EV-BE-39 | Rechazo de cruce de aula |
+| EV-BE-40 | Cambio de estado sin modificaciones |
+| EV-BE-41 | Registro válido de matrícula |
