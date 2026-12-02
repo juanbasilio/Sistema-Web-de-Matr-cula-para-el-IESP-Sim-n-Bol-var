@@ -16,7 +16,7 @@ function errorLogin(string $mensaje): void
 {
     $_SESSION['error_login'] = $mensaje;
 
-    header('Location: ../../frontend/index.php');
+   header('Location: ../../frontend/pages/login.php');
     exit;
 }
 
