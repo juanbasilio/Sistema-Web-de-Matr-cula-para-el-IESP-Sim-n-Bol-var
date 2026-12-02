@@ -193,11 +193,19 @@ function escapar($valor): string
                     Consulta tus solicitudes y su estado.
                 </p>
 
-                <span class="matricula-estado">
+                <p>
+    Solicitudes registradas: <?= count($matriculas) ?>
+</p>
 
-                    <?= count($matriculas) ?> solicitudes
+<?php if ($estudiante): ?>
 
-                </span>
+    <a href="solicitud-matricula.php"
+       class="matricula-estado"
+       style="display:block; text-decoration:none; text-align:center;">
+        Solicitar matr&iacute;cula &rarr;
+    </a>
+
+<?php endif; ?>
 
             </article>
 
